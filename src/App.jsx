@@ -18,9 +18,10 @@ import {
 } from 'lucide-react';
 import LogoWA from './assets/images/logo-wa-white.svg?react';
 import LogoFooter from './assets/images/logo-footer.svg?react';
+import WillamsPhoto from './assets/images/willams-profile-optimized.jpg';
 import './App.css';
 
-const whatsappUrl = 'https://wa.me/5581999999999?text=Ol%C3%A1%2C%20Willams!%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20cont%C3%A1bil.';
+const whatsappUrl = 'https://wa.me/5581954747197?text=Ol%C3%A1%2C%20Willams!%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20cont%C3%A1bil.';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 36 },
@@ -151,7 +152,7 @@ function Hero() {
 
       <motion.div className="heroVisual" initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.9, ease: 'easeOut' }}>
         <div className="profileCardFull">
-          <img className="profileBg" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&h=800&fit=crop" alt="" />
+          <img className="profileBg" src={WillamsPhoto} alt="Willams Amaral - Contador" />
           <div className="profileOverlay">
             <div className="profileContent">
               <div className="profileNameRow">
