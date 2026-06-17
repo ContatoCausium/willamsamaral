@@ -21,7 +21,7 @@ import LogoFooter from './assets/images/logo-footer.svg?react';
 import WillamsPhoto from './assets/images/willams-profile-optimized.jpg';
 import './App.css';
 
-const whatsappUrl = 'https://wa.me/5581954747197?text=Ol%C3%A1%2C%20Willams!%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20cont%C3%A1bil.';
+const whatsappUrl = 'https://wa.me/5581995477197?text=Ol%C3%A1%2C%20Willams!%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20cont%C3%A1bil.';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 36 },
