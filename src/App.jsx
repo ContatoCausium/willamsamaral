@@ -352,7 +352,7 @@ function Footer() {
       <div className="footerSocial">
         <a href="https://wa.me/5581995477197" target="_blank" rel="noreferrer" aria-label="WhatsApp"><FaWhatsapp size={20} /></a>
         <a href="https://www.instagram.com/amaralwillams/" target="_blank" rel="noreferrer" aria-label="Instagram"><FaInstagram size={20} /></a>
-        <a href="mailto:willams@ctcontabil.com.br" aria-label="E-mail"><HiOutlineMail size={20} /></a>
+        <a href="mailto:willams-araujo@live.com" aria-label="E-mail"><HiOutlineMail size={20} /></a>
       </div>
       <p>© 2026 Willams Amaral. Serviços Contábeis em Recife/PE.</p>
     </footer>
