@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { FaWhatsapp, FaInstagram, FaLinkedin } from 'react-icons/fa6';
+import { FaWhatsapp, FaInstagram } from 'react-icons/fa6';
+import { HiOutlineMail } from 'react-icons/hi';
 import {
   ArrowUpRight,
   BadgeCheck,
@@ -351,7 +352,7 @@ function Footer() {
       <div className="footerSocial">
         <a href="#" aria-label="WhatsApp"><FaWhatsapp size={20} /></a>
         <a href="#" aria-label="Instagram"><FaInstagram size={20} /></a>
-        <a href="#" aria-label="LinkedIn"><FaLinkedin size={20} /></a>
+        <a href="mailto:willams@ctcontabil.com.br" aria-label="E-mail"><HiOutlineMail size={20} /></a>
       </div>
       <p>© 2026 Willams Amaral. Serviços Contábeis em Recife/PE.</p>
     </footer>
