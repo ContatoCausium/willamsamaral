@@ -746,8 +746,36 @@ h1, h2, h3, p { margin-top: 0; }
 @media (max-width: 720px) {
   .header { padding: 0 20px; height: 72px; }
   .sectionPadding { padding: 78px 22px; }
-  .hero { padding: 118px 22px 110px; min-height: auto; gap: 34px; }
-  .hero h1 { font-size: clamp(42px, 15vw, 64px); }
+  .hero {
+    padding: 118px 16px 110px;
+    min-height: auto;
+    gap: 34px;
+  }
+  .heroContent {
+    max-width: 100%;
+    width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 12vw, 3.5rem);
+    line-height: 0.92;
+    letter-spacing: -0.06em;
+    max-width: 100%;
+  }
+  .heroText {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .heroActions {
+    width: 100%;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .heroActions a {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    white-space: nowrap;
+  }
   .heroStats, .featuredGrid, .servicesGrid, .testimonialRow, .audienceGrid, .timeline, .twoColumns, .blueStrip {
     grid-template-columns: 1fr;
   }
