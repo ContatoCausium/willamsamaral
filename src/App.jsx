@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { FaWhatsapp, FaInstagram, FaLinkedin } from 'react-icons/fa6';
 import {
   ArrowUpRight,
   BadgeCheck,
@@ -10,12 +11,13 @@ import {
   Landmark,
   MapPin,
   Menu,
-  MessageCircle,
   ReceiptText,
   ShieldCheck,
   Sparkles,
   UserRoundCheck,
 } from 'lucide-react';
+import LogoWA from './assets/images/logo-wa-white.svg?react';
+import LogoFooter from './assets/images/logo-footer.svg?react';
 import './App.css';
 
 const whatsappUrl = 'https://wa.me/5581999999999?text=Ol%C3%A1%2C%20Willams!%20Vim%20pelo%20site%20e%20quero%20orienta%C3%A7%C3%A3o%20cont%C3%A1bil.';
@@ -97,7 +99,7 @@ function Header() {
   return (
     <header className="header">
       <a className="brand" href="#inicio" aria-label="Willams Amaral Início">
-        <span>Willams Amaral</span>
+        <LogoWA className="brandLogo" alt="Willams Amaral Contabilidade" />
       </a>
 
       <nav className="nav" aria-label="Menu principal">
@@ -139,7 +141,7 @@ function Hero() {
 
         <motion.div className="heroActions" variants={fadeUp}>
           <a className="primaryBtn" href={whatsappUrl} target="_blank" rel="noreferrer">
-            Falar no WhatsApp <MessageCircle size={18} />
+            Falar no WhatsApp <FaWhatsapp size={18} />
           </a>
           <a className="secondaryBtn" href="#servicos">
             Ver serviços
@@ -326,7 +328,7 @@ function FinalCta() {
         <h2>RESOLVA SUA CONTABILIDADE COM SEGURANÇA, AGILIDADE E ORIENTAÇÃO ESPECIALIZADA.</h2>
         <p>Abra, regularize ou organize sua empresa com apoio contábil em Recife/PE.</p>
         <a className="primaryBtn" href={whatsappUrl} target="_blank" rel="noreferrer">
-          Chamar no WhatsApp <MessageCircle size={18} />
+          Chamar no WhatsApp <FaWhatsapp size={18} />
         </a>
       </motion.div>
     </section>
@@ -337,8 +339,7 @@ function Footer() {
   return (
     <footer className="footer sectionDark">
       <a className="brand" href="#inicio">
-        <span className="brandMark">WA</span>
-        <span>Willams Amaral</span>
+        <LogoFooter className="brandLogo brandLogoFooter" alt="Willams Amaral Contabilidade & Consultoria" />
       </a>
       <nav className="nav footerNav">
         <a href="#servicos">Serviços</a>
@@ -346,6 +347,11 @@ function Footer() {
         <a href="#processo">Como funciona</a>
         <a href="#contato">Contato</a>
       </nav>
+      <div className="footerSocial">
+        <a href="#" aria-label="WhatsApp"><FaWhatsapp size={20} /></a>
+        <a href="#" aria-label="Instagram"><FaInstagram size={20} /></a>
+        <a href="#" aria-label="LinkedIn"><FaLinkedin size={20} /></a>
+      </div>
       <p>© 2026 Willams Amaral. Serviços Contábeis em Recife/PE.</p>
     </footer>
   );
