@@ -146,8 +146,8 @@
 .fecho__frase .palavra {
   display: inline-block;
   overflow: hidden;
-  padding-bottom: 0.08em;
-  margin-bottom: -0.08em;
+  padding: 0.12em 0 0.24em;
+  margin: -0.12em 0 -0.24em;
   vertical-align: top;
 }
 .fecho__frase .palavra > span {
@@ -180,6 +180,10 @@
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+.contatos svg.icone-zap {
+  fill: #25d366;
+  stroke: none;
 }
 .contatos span {
   display: grid;

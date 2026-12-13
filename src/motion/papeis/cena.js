@@ -286,10 +286,11 @@ export function criarCena(canvas, { mobile, reduzido, fibraUrl }) {
   const ZONAS = mobile
     ? [{ eixo: 'y', lado: -1, limite: 0.16 }, { eixo: 'y', lado: 1, limite: -0.86 }] // texto no topo e a linha de rodapé
     : [
-        // coluna do título e do subtítulo: só na altura do texto, com borda arredondada e irregular
-        { eixo: 'coluna', limite: -0.06, centroY: -0.04, meiaAlt: 0.52, curva: 0.2, faixa: 0.26 },
         { eixo: 'y', lado: -1, limite: 0.72 }, // nav
         { eixo: 'y', lado: 1, limite: -0.78, deX: 0.5 }, // "Role para organizar" no canto de baixo
+        // coluna do título e do subtítulo: só na altura do texto, com borda arredondada e irregular.
+        // Vem por último: a nav puxa para baixo papéis que estavam acima da tela, e eles caíam sobre o título.
+        { eixo: 'coluna', limite: -0.06, centroY: 0.0, meiaAlt: 0.62, curva: 0.2, faixa: 0.26 },
       ];
   const ndc = new THREE.Vector3(), comp = (v, lim, faixaC) => (v >= lim + faixaC ? v : lim + faixaC * Math.exp((v - lim - faixaC) / faixaC));
   // na ordem, os papéis que sobram no ar também não passam sobre o celular (elipse em volta da moldura, na tela)

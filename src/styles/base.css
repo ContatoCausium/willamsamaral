@@ -86,8 +86,8 @@ a {
 .mascara {
   display: block;
   overflow: hidden;
-  padding-bottom: 0.1em;
-  margin-bottom: -0.1em;
+  padding: 0.12em 0 0.24em;
+  margin: -0.12em 0 -0.24em;
 }
 .mascara > span {
   display: block;
@@ -166,6 +166,11 @@ a {
   width: 18px;
   height: 18px;
   flex: none;
+}
+/* ícone oficial do WhatsApp, sempre no verde da marca */
+.icone-zap {
+  fill: #25d366;
+  stroke: none;
 }
 .pilula--branca {
   background: #fff;

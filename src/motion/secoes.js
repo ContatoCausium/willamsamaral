@@ -155,7 +155,7 @@ export function montarPlanos({ reduzido }) {
     scrollTrigger: { trigger: sec.querySelector('.planos__folhas'), start: 'top 82%' },
   });
   gsap.from(frase.querySelectorAll('.palavra > span'), {
-    yPercent: 115, ease: 'power3.out', stagger: 0.12,
+    yPercent: 140, ease: 'power3.out', stagger: 0.12,
     scrollTrigger: { trigger: frase, start: 'top 90%', end: 'top 50%', scrub: 0.5 },
   });
 }
@@ -171,7 +171,7 @@ export function montarEntradas({ reduzido }) {
   });
   document.querySelectorAll('main > section:not(.palco) .titulo').forEach(t => {
     gsap.from(t.querySelectorAll('.mascara > span'), {
-      yPercent: 112, duration: 0.9, ease: 'power3.out', stagger: 0.08,
+      yPercent: 140, duration: 0.9, ease: 'power3.out', stagger: 0.08,
       scrollTrigger: { trigger: t, start: 'top 86%' },
     });
   });

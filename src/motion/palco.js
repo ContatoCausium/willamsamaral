@@ -64,7 +64,7 @@ export function montarPalco({ reduzido }) {
   }
 
   gsap.set(ordem, { visibility: 'visible' });
-  gsap.set(linhasOrdem, { yPercent: 112 });
+  gsap.set(linhasOrdem, { yPercent: 140 });
   const tl = gsap.timeline({
     defaults: { ease: 'power2.inOut' },
     scrollTrigger: {
@@ -81,7 +81,7 @@ export function montarPalco({ reduzido }) {
   });
   // a linha do tempo dura exatamente 1: as posições abaixo são frações do pin
   tl.to({}, { duration: 1 }, 0);
-  tl.to(linhasHero, { yPercent: -112, duration: 0.14, stagger: 0.025 }, 0.04);
+  tl.to(linhasHero, { yPercent: -140, duration: 0.14, stagger: 0.025 }, 0.04);
   tl.to(restoHero, { autoAlpha: 0, y: -24, duration: 0.1, stagger: 0.02 }, 0.04);
   tl.to(role, { autoAlpha: 0, duration: 0.06 }, 0.02);
   tl.to(linhasOrdem, { yPercent: 0, duration: 0.12, stagger: 0.03, ease: 'power3.out' }, 0.6);
