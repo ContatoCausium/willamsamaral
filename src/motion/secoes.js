@@ -128,7 +128,7 @@ export function montarServicos({ reduzido }) {
   const papel = document.querySelector('.cupom');
   if (!papel || reduzido) return;
   gsap.fromTo(papel,
-    { rotationY: ehCelular() ? 0 : -14, rotationZ: 3.5 },
+    { rotationY: ehCelular() ? 0 : -14, rotationZ: ehCelular() ? 2 : 3.5 },
     {
       rotationY: ehCelular() ? 0 : -4, rotationZ: 1, ease: 'none',
       scrollTrigger: { trigger: '.servicos__trilho', start: 'top bottom', end: 'bottom top', scrub: true },

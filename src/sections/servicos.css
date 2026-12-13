@@ -133,6 +133,8 @@
     padding: 56px 0 90px;
   }
   .cupom {
+    /* mais estreito que a coluna: girado, o cupom não pode passar da tela (dava rolagem lateral) */
+    margin-inline: 14px;
     transform: rotateZ(1.5deg);
   }
   .cupom__papel {
