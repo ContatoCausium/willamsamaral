@@ -1,0 +1,262 @@
+.planos {
+  padding: clamp(110px, 15vh, 160px) var(--margem) 28px;
+  overflow: hidden;
+}
+
+.planos__cabeca {
+  text-align: center;
+}
+.planos__cabeca .rotulo {
+  margin-bottom: 16px;
+}
+.planos__apoio {
+  margin: 14px 0 0;
+  font-weight: 700;
+  font-size: clamp(22px, 2.4vw, 36px);
+  letter-spacing: -0.03em;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.planos__folhas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 330px));
+  justify-content: center;
+  gap: clamp(20px, 3vw, 44px);
+  margin-top: clamp(60px, 9vh, 100px);
+}
+
+.plano {
+  position: relative;
+  padding: 40px 30px 30px;
+  border-radius: 2px;
+  color: var(--tinta);
+  rotate: var(--giro);
+  box-shadow: var(--sombra-papel-azul);
+}
+.plano .clipe {
+  position: absolute;
+  top: -30px;
+  left: 36px;
+  width: 26px;
+  fill: none;
+  stroke: #c9cfd9;
+  stroke-width: 4;
+  stroke-linecap: round;
+  filter: drop-shadow(2px 4px 3px rgba(4, 12, 28, 0.35));
+}
+.plano h3 {
+  margin: 0;
+  font-weight: 750;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+.plano__selo {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  margin: 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--teal);
+  color: var(--marinho-escuro);
+  font-size: 12px;
+  font-weight: 750;
+}
+.plano__preco {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 18px 0 22px;
+  font-weight: 800;
+  font-size: clamp(48px, 4.6vw, 64px);
+  letter-spacing: -0.05em;
+  line-height: 0.95;
+  color: var(--marinho);
+}
+.plano__preco small {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: 0;
+  color: var(--tinta-suave);
+  flex-basis: 100%;
+}
+.plano__preco span {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--tinta-suave);
+}
+.plano ul {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding: 20px 0 0;
+  border-top: 1px dashed #c3c9d3;
+  list-style: none;
+  font-size: 15px;
+}
+.plano li {
+  display: flex;
+  gap: 10px;
+}
+.plano li::before {
+  content: '';
+  flex: none;
+  width: 14px;
+  height: 8px;
+  margin-top: 4px;
+  border-left: 2.5px solid var(--teal-escuro);
+  border-bottom: 2.5px solid var(--teal-escuro);
+  rotate: -45deg;
+}
+.plano__nota {
+  margin: 22px 0 0;
+  font-size: 13px;
+  color: var(--tinta-suave);
+}
+.plano--destaque {
+  outline: 3px solid var(--teal);
+  outline-offset: -3px;
+}
+
+.planos__pf {
+  margin: 56px auto 0;
+  max-width: 44em;
+  text-align: center;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.fecho {
+  display: grid;
+  justify-items: center;
+  gap: 40px;
+  padding: clamp(120px, 18vh, 200px) 0 clamp(90px, 13vh, 140px);
+  text-align: center;
+}
+.fecho__frase {
+  margin: 0;
+  max-width: 12em;
+  font-weight: 800;
+  font-size: clamp(56px, 8.6vw, 150px);
+  letter-spacing: -0.055em;
+  line-height: 0.92;
+}
+.fecho__frase .palavra {
+  display: inline-block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+  vertical-align: top;
+}
+.fecho__frase .palavra > span {
+  display: inline-block;
+}
+
+.contatos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 40px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.contatos a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  text-decoration: none;
+  color: #fff;
+}
+.contatos svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.contatos span {
+  display: grid;
+  font-size: 16px;
+  font-weight: 600;
+}
+.contatos small {
+  font-size: 12px;
+  font-weight: 550;
+  color: rgba(255, 255, 255, 0.6);
+}
+.contatos a:hover span {
+  text-decoration: underline;
+  text-decoration-color: var(--teal);
+  text-underline-offset: 4px;
+}
+
+.rodape {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.72);
+}
+.rodape__marca svg {
+  width: 52px;
+  color: #fff;
+}
+.rodape__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+}
+.rodape__links a {
+  text-decoration: none;
+}
+.rodape__links a:hover {
+  color: #fff;
+}
+.rodape p {
+  margin: 0;
+}
+.rodape .preencher {
+  color: #fff;
+}
+
+@media (max-width: 960px) {
+  .planos__folhas {
+    grid-template-columns: minmax(0, 420px);
+    gap: 54px;
+  }
+  .rodape {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .planos .titulo {
+    font-size: clamp(40px, 11vw, 60px);
+  }
+  .plano {
+    padding: 34px 22px 24px;
+  }
+  .fecho__frase {
+    font-size: clamp(48px, 14vw, 72px);
+  }
+  .contatos {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .fecho .pilula {
+    white-space: normal;
+    height: auto;
+    min-height: 48px;
+    padding: 12px 22px;
+    text-align: left;
+  }
+}

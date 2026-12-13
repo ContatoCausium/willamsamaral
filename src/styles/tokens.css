@@ -1,0 +1,37 @@
+/* Marca Willams Amaral: marinho do monograma, ponto azul-piscina, papel claro. */
+:root {
+  --marinho: #18325a;
+  --marinho-escuro: #0f2140;
+  --marinho-claro: #2a4d82;
+  --teal: #69cbd3;
+  --teal-escuro: #2c8b94;
+  --tinta: #0f1d36;
+  --tinta-suave: #4a5876;
+  --papel: #f3f4f6;
+  --folha: #fbfbf8;
+  --branco: #ffffff;
+  --fio: rgba(15, 29, 54, 0.14);
+
+  /* degradê das seções azuis (repete em palco, impostos, servicos e planos via .azul) */
+  --azul-a: #22457c;
+  --azul-b: #142b50;
+  --azul-c: #0f2140;
+
+  --fonte: 'Figtree Variable', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --margem: clamp(20px, 4.4vw, 64px);
+  --t-display: clamp(52px, 6.6vw, 112px);
+  --t-titulo: clamp(40px, 5.4vw, 92px);
+  --t-texto: clamp(16px, 1.2vw, 19px);
+
+  --fibra: url('/texturas/papel-fibra.webp');
+  --sombra-papel:
+    1px 2px 2px rgba(15, 29, 54, 0.08),
+    6px 12px 16px rgba(15, 29, 54, 0.1),
+    16px 28px 44px rgba(15, 29, 54, 0.1);
+  --sombra-papel-azul:
+    1px 2px 2px rgba(4, 12, 28, 0.25),
+    8px 16px 22px rgba(4, 12, 28, 0.28),
+    20px 36px 60px rgba(4, 12, 28, 0.25);
+}

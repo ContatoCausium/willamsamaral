@@ -1,6 +1,6 @@
 {
   "name": "willams-contabil-site",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,17 +9,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "framer-motion": "latest",
-    "lucide-react": "^1.20.0",
-    "react": "latest",
-    "react-dom": "latest",
-    "react-icons": "^5.6.0",
-    "vite": "latest"
+    "@fontsource-variable/figtree": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "three": "0.187.0"
   },
   "devDependencies": {
-    "sharp": "^0.35.1",
-    "svgo": "^4.0.1",
-    "vite-plugin-svgr": "^5.2.0"
+    "vite": "8.4.2"
   }
 }

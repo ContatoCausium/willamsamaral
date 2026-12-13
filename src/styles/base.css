@@ -1,0 +1,225 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fonte);
+  font-weight: 470;
+  color: var(--tinta);
+  background: var(--azul-c);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.pular {
+  position: fixed;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--marinho);
+  font-weight: 650;
+  text-decoration: none;
+}
+.pular:focus {
+  top: 12px;
+}
+
+/* ---------- fundos ---------- */
+.azul {
+  position: relative;
+  color: #fff;
+  background: radial-gradient(120% 95% at 28% 18%, var(--azul-a), var(--azul-b) 62%, var(--azul-c));
+  isolation: isolate;
+}
+.azul::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grao, none);
+  background-size: 180px;
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 0;
+}
+.azul > * {
+  position: relative;
+  z-index: 1;
+}
+
+.papel {
+  position: relative;
+  background: var(--papel);
+  color: var(--tinta);
+}
+
+/* ---------- tipografia ---------- */
+.mascara {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}
+.mascara > span {
+  display: block;
+  will-change: transform;
+}
+
+.titulo-display,
+.titulo {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+.titulo-display {
+  font-size: var(--t-display);
+}
+.titulo {
+  font-size: var(--t-titulo);
+}
+
+.rotulo {
+  margin: 0 0 20px;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+}
+.azul .rotulo {
+  color: var(--teal);
+}
+.papel .rotulo {
+  color: var(--marinho-claro);
+}
+
+.texto {
+  margin: 22px 0 0;
+  max-width: 33em;
+  font-size: var(--t-texto);
+  line-height: 1.5;
+}
+.azul .texto {
+  color: rgba(255, 255, 255, 0.84);
+}
+.papel .texto {
+  color: var(--tinta-suave);
+}
+
+.preencher {
+  padding: 0 0.3em;
+  border-radius: 4px;
+  background: rgba(105, 203, 211, 0.22);
+  font-weight: 600;
+}
+
+/* ---------- botões ---------- */
+.pilula {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
+  font: 650 15px/1 var(--fonte);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background-color 0.25s, color 0.25s, box-shadow 0.25s;
+}
+.pilula:hover {
+  transform: translateY(-2px);
+}
+.pilula:active {
+  transform: translateY(0) scale(0.98);
+}
+.pilula svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.pilula--branca {
+  background: #fff;
+  color: var(--marinho);
+  box-shadow: 0 10px 24px rgba(4, 12, 28, 0.25);
+}
+.pilula--marinho {
+  background: var(--marinho);
+  color: #fff;
+}
+.pilula--contorno {
+  background: transparent;
+  color: #fff;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.7);
+}
+.pilula--contorno:hover {
+  box-shadow: inset 0 0 0 1.5px #fff;
+}
+
+/* ---------- papel em DOM ---------- */
+.folha {
+  background-color: var(--folha);
+  background-image: var(--fibra);
+  background-size: 320px;
+  box-shadow: var(--sombra-papel);
+}
+.barra {
+  display: block;
+  height: 7px;
+  border-radius: 2px;
+  background: #d5d9e0;
+}
+.barra--escura {
+  background: #b9bfca;
+}
+.codigo-barras {
+  height: 34px;
+  background: repeating-linear-gradient(
+    90deg,
+    #2b3245 0 2px,
+    transparent 2px 4px,
+    #2b3245 4px 5px,
+    transparent 5px 8px,
+    #2b3245 8px 11px,
+    transparent 11px 12px
+  );
+  opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

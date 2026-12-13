@@ -1,0 +1,200 @@
+.ti {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 40px;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(110px, 14vh, 150px) var(--margem) clamp(80px, 10vh, 120px);
+  overflow: hidden;
+}
+
+.ti__tabela {
+  width: min(100%, 520px);
+  margin-top: 34px;
+  border-collapse: collapse;
+  font-size: 17px;
+}
+.ti__tabela caption {
+  caption-side: bottom;
+  padding-top: 12px;
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--tinta-suave);
+}
+.ti__tabela th,
+.ti__tabela td {
+  padding: 15px 0;
+  border-top: 1px solid var(--fio);
+  font-weight: 500;
+  text-align: left;
+}
+.ti__tabela td {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ti__tabela tr:last-child th,
+.ti__tabela tr:last-child td {
+  border-bottom: 1px solid var(--fio);
+}
+.ti__destaque th,
+.ti__destaque td {
+  font-weight: 800;
+  color: var(--marinho);
+}
+.ti__destaque td {
+  color: var(--teal-escuro);
+}
+
+/* ---------- gráfico de pilhas de papel em 3D de CSS ---------- */
+.grafico {
+  position: relative;
+  height: 600px;
+  perspective: 1700px;
+  perspective-origin: 50% 20%;
+}
+.grafico__chao {
+  position: absolute;
+  left: 50%;
+  top: 68%;
+  width: 640px;
+  height: 340px;
+  margin: -170px 0 0 -320px;
+  transform-style: preserve-3d;
+  transform: rotateX(57deg) rotateZ(-30deg);
+}
+
+.pilha {
+  --h: 0px;
+  --l: 84px;
+  --p: 108px;
+  position: absolute;
+  left: calc(var(--x) * 104px);
+  top: 110px;
+  width: var(--l);
+  height: var(--p);
+  transform-style: preserve-3d;
+}
+.pilha__topo,
+.pilha__frente,
+.pilha__lado {
+  position: absolute;
+  backface-visibility: visible;
+}
+.pilha__topo {
+  inset: 0;
+  transform: translateZ(var(--h));
+  background: var(--folha) var(--doc, none) center / cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(15, 29, 54, 0.06);
+}
+.pilha__frente {
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: var(--h);
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg);
+  background: repeating-linear-gradient(to bottom, #f7f7f4 0 3px, #d6dae1 3px 4px);
+}
+.pilha__lado {
+  top: 0;
+  right: 0;
+  width: var(--h);
+  height: 100%;
+  transform-origin: 100% 50%;
+  transform: rotateY(90deg);
+  background: repeating-linear-gradient(to right, #e4e6eb 0 3px, #c3c8d1 3px 4px);
+}
+/* sombra no chão */
+.pilha::before {
+  content: '';
+  position: absolute;
+  inset: 6px -14px -18px 4px;
+  background: radial-gradient(closest-side, rgba(15, 29, 54, 0.22), transparent);
+  filter: blur(6px);
+  opacity: calc(min(1, var(--hn, 0)));
+}
+.pilha em {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 26px);
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 550;
+  color: var(--tinta-suave);
+  white-space: nowrap;
+  transform: translateX(-50%) rotateZ(30deg) rotateX(-57deg);
+}
+.pilha__etiqueta {
+  position: absolute;
+  right: 3%;
+  top: 2%;
+  z-index: 2;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--marinho);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  opacity: 0;
+}
+.pilha__etiqueta::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -7px;
+  margin-left: -7px;
+  border: 7px solid transparent;
+  border-bottom: 0;
+  border-top-color: var(--marinho);
+}
+
+.pilha[data-tipo='nota'] { --doc: url('/papeis/nota.webp'); }
+.pilha[data-tipo='recibo'] { --doc: url('/papeis/recibo-b.webp'); }
+.pilha[data-tipo='boleto'] { --doc: url('/papeis/boleto.webp'); }
+.pilha[data-tipo='nota-b'] { --doc: url('/papeis/nota-b.webp'); }
+.pilha[data-tipo='extrato'] { --doc: url('/papeis/extrato.webp'); }
+.pilha[data-tipo='nota-c'] { --doc: url('/papeis/nota-c.webp'); }
+
+@media (max-width: 1100px) {
+  .grafico__chao {
+    scale: 0.8;
+  }
+  .grafico {
+    height: 480px;
+  }
+}
+
+@media (max-width: 860px) {
+  .ti {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-top: 96px;
+  }
+  .ti .titulo {
+    font-size: clamp(44px, 12vw, 64px);
+  }
+  .ti .texto {
+    font-size: 15px;
+  }
+  .ti__tabela {
+    font-size: 15px;
+  }
+  .grafico {
+    height: 380px;
+    margin: 0 calc(var(--margem) * -1);
+  }
+  .grafico__chao {
+    scale: 0.56;
+    top: 60%;
+  }
+  .pilha__etiqueta {
+    top: 4%;
+    right: var(--margem);
+    font-size: 14px;
+  }
+}

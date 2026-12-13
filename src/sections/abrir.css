@@ -1,0 +1,287 @@
+.abrir {
+  height: 100vh;
+  height: 100svh;
+  min-height: 640px;
+  overflow: hidden;
+}
+
+.abrir__grade {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--margem);
+}
+
+.relogio {
+  display: flex;
+  align-items: baseline;
+  gap: 0.12em;
+  margin: 0 0 10px -0.05em;
+  font-weight: 800;
+  font-size: clamp(150px, 19vw, 300px);
+  letter-spacing: -0.06em;
+  line-height: 0.82;
+  color: var(--marinho);
+  font-variant-numeric: tabular-nums;
+}
+.relogio small {
+  font-size: 0.22em;
+  letter-spacing: -0.02em;
+  color: var(--teal-escuro);
+}
+
+/* ---------- celular e documento ---------- */
+.abrir__cena {
+  position: relative;
+  align-self: stretch;
+}
+
+.celular {
+  position: absolute;
+  left: 50%;
+  bottom: -24px;
+  width: 360px;
+  height: 640px;
+  translate: -50% 0;
+  padding: 12px;
+  border-radius: 54px;
+  background: linear-gradient(160deg, #ffffff, #e9ecf2);
+  box-shadow:
+    inset 0 0 0 1.5px #d7dce6,
+    6px 14px 20px rgba(15, 29, 54, 0.12),
+    26px 44px 80px rgba(15, 29, 54, 0.18);
+  z-index: 2;
+}
+.celular__tela {
+  height: 100%;
+  border-radius: 44px;
+  overflow: hidden;
+}
+
+.zap {
+  display: flex;
+  flex-direction: column;
+  background: #eef1f6;
+}
+.zap__topo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 44px 20px 14px;
+  background: var(--marinho);
+  color: #fff;
+}
+.zap__avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--marinho-escuro);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.18);
+}
+.zap__avatar svg {
+  width: 26px;
+}
+.zap__quem {
+  display: grid;
+  font-size: 15px;
+  line-height: 1.2;
+}
+.zap__quem small {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.zap__conversa {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 18px 16px;
+}
+.bolha {
+  max-width: 82%;
+  margin: 0;
+  padding: 10px 13px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.35;
+  opacity: 0;
+  transform: translateY(12px) scale(0.96);
+  transform-origin: bottom left;
+}
+.bolha--cliente {
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+  background: var(--marinho);
+  color: #fff;
+  transform-origin: bottom right;
+}
+.bolha--willams {
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+  background: #fff;
+  color: var(--tinta);
+  box-shadow: 0 1px 2px rgba(15, 29, 54, 0.08);
+}
+
+.zap__campo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 12px 44px;
+}
+.zap__digitando {
+  flex: 1;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 24px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--tinta);
+  overflow: hidden;
+}
+.zap__cursor {
+  width: 2px;
+  height: 18px;
+  margin-left: 2px;
+  background: var(--marinho-claro);
+  animation: piscar 1s steps(1) infinite;
+}
+@keyframes piscar {
+  50% {
+    opacity: 0;
+  }
+}
+.zap__enviar {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--marinho);
+  transition: transform 0.15s;
+}
+.zap__enviar.apertado {
+  transform: scale(0.86);
+  background: var(--marinho-escuro);
+}
+.zap__enviar svg {
+  width: 20px;
+  fill: #fff;
+}
+
+/* o comprovante sai pelo topo do celular, como cupom de impressora */
+.cnpj {
+  position: absolute;
+  left: 50%;
+  bottom: calc(640px - 24px - 60px);
+  width: 290px;
+  padding: 30px 24px 22px;
+  translate: -50% 0;
+  z-index: 1;
+  display: grid;
+  gap: 10px;
+  rotate: -2deg;
+}
+.cnpj__serrilha {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -9px;
+  height: 10px;
+  background:
+    linear-gradient(135deg, transparent 50%, var(--folha) 50%) 0 0 / 14px 10px,
+    linear-gradient(225deg, transparent 50%, var(--folha) 50%) 0 0 / 14px 10px;
+}
+.cnpj__titulo {
+  margin: 0;
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.cnpj__sub {
+  margin: -6px 0 4px;
+  font-size: 11px;
+  color: var(--tinta-suave);
+}
+.cnpj__tabela {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border: 1px solid #d9dde4;
+}
+.cnpj__tabela span {
+  height: 22px;
+  border: 1px solid #e6e9ee;
+}
+
+@media (max-width: 900px) {
+  .abrir__grade {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    padding-top: 88px;
+  }
+  .relogio {
+    font-size: clamp(96px, 26vw, 150px);
+  }
+  .abrir .titulo {
+    font-size: clamp(36px, 9.6vw, 56px);
+  }
+  .abrir .texto {
+    font-size: 15px;
+    margin-top: 14px;
+  }
+  .abrir__cena {
+    min-height: 0;
+  }
+  .celular {
+    left: auto;
+    right: -10px;
+    translate: 0 0;
+    width: 230px;
+    height: 400px;
+    bottom: -190px;
+    padding: 8px;
+    border-radius: 38px;
+  }
+  .celular__tela {
+    border-radius: 31px;
+  }
+  .zap__topo {
+    padding: 26px 12px 10px;
+  }
+  .zap__conversa {
+    padding: 10px;
+    gap: 6px;
+  }
+  .bolha {
+    font-size: 11px;
+    padding: 7px 9px;
+  }
+  .zap__campo {
+    display: none;
+  }
+  .cnpj {
+    left: auto;
+    right: 20px;
+    translate: 0 0;
+    width: 190px;
+    padding: 20px 16px 14px;
+    gap: 7px;
+    bottom: calc(400px - 190px - 40px);
+  }
+  .cnpj__titulo {
+    font-size: 13px;
+  }
+  .cnpj .barra:nth-of-type(n + 3),
+  .cnpj .codigo-barras {
+    display: none;
+  }
+}
