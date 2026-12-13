@@ -146,8 +146,9 @@
 .fecho__frase .palavra {
   display: inline-block;
   overflow: hidden;
-  padding: 0.12em 0 0.24em;
-  margin: -0.12em 0 -0.24em;
+  /* folga nos quatro lados: acentos, pernas (p) e a última letra, que a entreletra negativa empurra para fora */
+  padding: 0.12em 0.1em 0.24em;
+  margin: -0.12em -0.1em -0.24em;
   vertical-align: top;
 }
 .fecho__frase .palavra > span {
